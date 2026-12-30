@@ -1,0 +1,7 @@
+Letakkan file musik favoritmu di folder ini dengan nama:
+music.mp3
+
+Tips:
+- Gunakan bitrate 128 kbps (sekitar 2–4 MB) agar tidak lambat saat dibuka di HP
+- Ubah judul lagu pada `audio.title` di file config.js
+- Sebelum file music.mp3 ditambahkan, website otomatis memutar melodi kotak musik waltz bawaan

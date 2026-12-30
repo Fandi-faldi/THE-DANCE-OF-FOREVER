@@ -1,0 +1,7 @@
+Letakkan foto kenangan di folder ini dengan nama:
+01.jpg, 02.jpg, 03.jpg, 04.jpg, 05.jpg, 06.jpg
+
+Tips:
+- Rasio ideal: 4:5 (portrait) atau 1:1 (kotak)
+- Ukuran file ideal: 150–400 KB agar cepat dibuka di HP
+- Jika jumlah foto diubah, sesuaikan juga array `photos` di file config.js
